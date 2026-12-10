@@ -3552,6 +3552,10 @@ version = "0.0.2"
 submodule = "extensions/mcp-server-threadbridge"
 version = "0.2.1"
 
+[mcp-server-tinyfish]
+submodule = "extensions/mcp-server-tinyfish"
+version = "0.1.0"
+
 [mcp-server-webflow]
 submodule = "extensions/mcp-server-webflow"
 version = "0.1.0"

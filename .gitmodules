@@ -3466,6 +3466,10 @@
 	path = extensions/mcp-server-threadbridge
 	url = https://github.com/dereklei12/zed-mcp-server-threadbridge.git
 
+[submodule "extensions/mcp-server-tinyfish"]
+	path = extensions/mcp-server-tinyfish
+	url = https://github.com/KeithZhai/zed-mcp-server-tinyfish.git
+
 [submodule "extensions/mcp-server-webflow"]
 	path = extensions/mcp-server-webflow
 	url = https://github.com/LoamStudios/zed-mcp-server-webflow.git
